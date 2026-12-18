@@ -1,0 +1,13 @@
+{
+  "name": "pt-cakra-bumi-perkasa",
+  "version": "1.0.0",
+  "description": "Website PT Cakra Bumi Perkasa menggunakan Tailwind CSS CDN (tanpa proses build)",
+  "main": "src/js/script.js",
+  "scripts": {
+    "dev": "node scripts/dev.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
